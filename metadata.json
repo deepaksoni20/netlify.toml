@@ -1,0 +1,21 @@
+{
+  "name": "FitAI Pro",
+  "short_name": "FitAI",
+  "description": "Elite AI-powered fitness companion with food scanning, step tracking, and personalized coaching.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2964/2964514.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#ccff00",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
